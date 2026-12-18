@@ -207,6 +207,26 @@
             white-space: nowrap;
             backdrop-filter: blur(4px);
         }
+        .page-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.3rem 1rem;
+            background: rgba(20, 184, 166, 0.1);
+            border: 1px solid rgba(20, 184, 166, 0.3);
+            border-radius: 40px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            color: var(--teal2);
+            text-decoration: none;
+            white-space: nowrap;
+            transition: all 0.3s;
+        }
+        .page-switch:hover {
+            background: var(--teal);
+            color: #fff;
+            border-color: var(--teal);
+        }
         #langBtn:hover {
             background: var(--blue);
             color: #fff;
@@ -1100,7 +1120,8 @@
                 <li><a href="#checklist" data-ar="القائمة" data-en="Checklist">القائمة</a></li>
             </ul>
         </nav>
-       
+        <div class="topbar-right">
+            <a href="devops.html" class="page-switch" data-ar="♾ خارطة DevOps" data-en="♾ DevOps Roadmap">♾ خارطة DevOps</a>
             <button id="langBtn" onclick="toggleLang()">
                 <span>🌐</span><span id="langLabel">English</span>
             </button>
@@ -1126,6 +1147,7 @@
         <div class="hero-cta">
             <a href="#path" class="btn-primary" data-ar="ابدأ المسار الآن" data-en="Start the Path Now">ابدأ المسار الآن</a>
             <a href="#resources" class="btn-secondary" data-ar="استكشف المصادر" data-en="Explore Resources">استكشف المصادر</a>
+            <a href="devops.html" class="btn-secondary" data-ar="خارطة DevOps" data-en="DevOps Roadmap">خارطة DevOps</a>
         </div>
         <div class="no-experience-badge">
             <strong data-ar="ملاحظة:" data-en="Note:">ملاحظة:</strong>
