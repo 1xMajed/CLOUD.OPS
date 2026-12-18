@@ -3,7 +3,11 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Cloud Engineer – خارطة طريق مهندس الكلاود</title>
+    <meta name="description" content="خارطة طريق مهندس DevOps للمبتدئين: ١٤ خطوة من Linux إلى CI/CD وKubernetes والمراقبة. A beginner DevOps Engineer roadmap in Arabic and English." />
+    <meta property="og:title" content="DevOps Engineer Roadmap – خارطة طريق مهندس DevOps" />
+    <meta property="og:description" content="14 steps from zero to DevOps Engineer: Linux, Docker, CI/CD, AWS, Terraform, Kubernetes, monitoring." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♾</text></svg>" />
+    <title>DevOps Engineer – خارطة طريق مهندس DevOps</title>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
     <style>
         /* ── Reset & Root ── */
@@ -191,7 +195,7 @@
             font-size: 1rem;
         }
         #langBtn {
-            display: ;
+            display: inline-flex;
             align-items: center;
             gap: 0.5rem;
             padding: 0.3rem 1rem;
@@ -206,26 +210,6 @@
             transition: all 0.3s;
             white-space: nowrap;
             backdrop-filter: blur(4px);
-        }
-        .page-switch {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            padding: 0.3rem 1rem;
-            background: rgba(20, 184, 166, 0.1);
-            border: 1px solid rgba(20, 184, 166, 0.3);
-            border-radius: 40px;
-            font-size: 0.75rem;
-            font-weight: 700;
-            color: var(--teal2);
-            text-decoration: none;
-            white-space: nowrap;
-            transition: all 0.3s;
-        }
-        .page-switch:hover {
-            background: var(--teal);
-            color: #fff;
-            border-color: var(--teal);
         }
         #langBtn:hover {
             background: var(--blue);
@@ -517,6 +501,14 @@
             padding: 0.2rem 0.7rem;
             border-radius: 40px;
             text-transform: uppercase;
+        }
+        .path-weeks {
+            font-size: 0.68rem;
+            font-weight: 700;
+            color: var(--text3);
+        }
+        .path-topics {
+            margin-top: 0.8rem;
         }
         .path-title {
             font-size: 1.08rem;
@@ -1101,13 +1093,14 @@
     </style>
 </head>
 
+
 <body>
 
     <!-- ══ TOPBAR ══════════════════════════════════════════════ -->
     <header id="topbar">
         <a href="#" class="logo">
-            <span class="cloud-icon">☁</span>
-            <span class="brand-name">Cloud Engineer</span>
+            <span class="cloud-icon">♾</span>
+            <span class="brand-name">DevOps Engineer</span>
         </a>
         <nav>
             <ul class="nav-links" id="navLinks">
@@ -1121,7 +1114,6 @@
             </ul>
         </nav>
         <div class="topbar-right">
-            <a href="devops.html" class="page-switch" data-ar="♾ خارطة DevOps" data-en="♾ DevOps Roadmap">♾ خارطة DevOps</a>
             <button id="langBtn" onclick="toggleLang()">
                 <span>🌐</span><span id="langLabel">English</span>
             </button>
@@ -1135,71 +1127,58 @@
         </div>
         <h1 class="hero-title">
             <span class="line1" data-ar="ابدأ من الصفر" data-en="Start From Zero">ابدأ من الصفر</span>
-            <span class="line2" data-ar="وكن مهندس كلاود في ٨ أشهر" data-en="Become a Cloud Engineer in 8 Months">وكن مهندس كلاود في 8 أشهر</span>
+            <span class="line2" data-ar="وكن مهندس DevOps في ١٠ أشهر" data-en="Become a DevOps Engineer in 10 Months">وكن مهندس DevOps في ١٠ أشهر</span>
         </h1>
-        <p class="hero-sub" data-ar="خارطة طريق مبسّطة للمبتدئين تمامًا — لا تحتاج معرفة سابقة. اتبع الخطوات بالترتيب، وستصل." data-en="A roadmap built for absolute beginners — no prior IT knowledge needed. Follow the steps in order, and you'll get there.">خارطة طريق مبسّطة للمبتدئين تمامًا — لا تحتاج معرفة سابقة. اتبع الخطوات بالترتيب، وستصل.</p>
+        <p class="hero-sub" data-ar="خارطة طريق DevOps مبسّطة للمبتدئين: من Linux إلى CI/CD وKubernetes والمراقبة. اتبع الخطوات بالترتيب، وستصل." data-en="A beginner-friendly DevOps roadmap: from Linux to CI/CD, Kubernetes and monitoring. Follow the steps in order, and you'll get there.">خارطة طريق DevOps مبسّطة للمبتدئين: من Linux إلى CI/CD وKubernetes والمراقبة. اتبع الخطوات بالترتيب، وستصل.</p>
         <div class="hero-stats">
-            <div class="stat-pill"><strong>8–9</strong><span data-ar="أشهر" data-en="months">أشهر</span></div>
+            <div class="stat-pill"><strong>10–12</strong><span data-ar="شهر" data-en="months">شهر</span></div>
             <div class="stat-pill"><strong>14</strong><span data-ar="خطوة" data-en="steps">خطوة</span></div>
             <div class="stat-pill"><strong>3</strong><span data-ar="شهادات" data-en="certs">شهادات</span></div>
-            <div class="stat-pill"><strong>0</strong><span data-ar="خبرة" data-en="experience">خبرة</span></div>
+            <div class="stat-pill"><strong>6</strong><span data-ar="مشاريع" data-en="projects">مشاريع</span></div>
         </div>
         <div class="hero-cta">
             <a href="#path" class="btn-primary" data-ar="ابدأ المسار الآن" data-en="Start the Path Now">ابدأ المسار الآن</a>
-            <a href="#resources" class="btn-secondary" data-ar="استكشف المصادر" data-en="Explore Resources">استكشف المصادر</a>
-            <a href="devops.html" class="btn-secondary" data-ar="خارطة DevOps" data-en="DevOps Roadmap">خارطة DevOps</a>
-        </div>
-        <div class="no-experience-badge">
-            <strong data-ar="ملاحظة:" data-en="Note:">ملاحظة:</strong>
-            <span data-ar=" هذا المسار مبني على أفضل الممارسات في سوق العمل، ومُرتَّب للمبتدئين خطوة بخطوة." data-en=" This path is built on industry best practices, ordered step by step for beginners.">  هذا المسار مبني على أفضل الممارسات في سوق العمل، ومُرتَّب للمبتدئين خطوة بخطوة.</span>
+            <a href="#projects" class="btn-secondary" data-ar="شوف المشاريع" data-en="See the Projects">شوف المشاريع</a>
         </div>
     </section>
 
     <div class="full-divider"></div>
 
-    <!-- ══ START HERE ════════════════════════════════════════ -->
+    <!-- ══ START HERE ══════════════════════════════════════════ -->
     <section class="section section-accent-1 reveal" id="start">
         <div class="section-label" data-ar="ابدأ هنا" data-en="START HERE">ابدأ هنا</div>
-        <h2 class="section-title" data-ar="لا تعرف شيئاً عن التقنية؟ هذا طبيعي" data-en="Know Nothing About Tech? That's Normal">لا تعرف شيئاً عن التقنية؟ هذا طبيعي</h2>
-        <p class="section-sub" data-ar="كل مهندس كلاود بدأ من نقطة الصفر. هذه الخارطة مرتّبة لتأخذك خطوة بخطوة دون أن تشعر بالضياع." data-en="Every cloud engineer started at zero. This roadmap is ordered to take you step by step without ever feeling lost.">كل مهندس كلاود بدأ من نقطة الصفر. هذه الخارطة مرتّبة لتأخذك خطوة بخطوة دون أن تشعر بالضياع.</p>
+        <h2 class="section-title" data-ar="ما هو DevOps أصلاً؟" data-en="What Is DevOps, Anyway?">ما هو DevOps أصلاً؟</h2>
+        <p class="section-sub" data-ar="DevOps هو جسر بين من يكتب الكود ومن يشغّله. مهمتك: أن يصل الكود من جهاز المطوّر إلى المستخدمين بسرعة وأمان وبدون عمل يدوي." data-en="DevOps is the bridge between those who write code and those who run it. Your job: get code from a developer's laptop to users quickly, safely and with no manual work.">DevOps هو جسر بين من يكتب الكود ومن يشغّله. مهمتك: أن يصل الكود من جهاز المطوّر إلى المستخدمين بسرعة وأمان وبدون عمل يدوي.</p>
 
-        <div class="callout info">
-            <span class="callout-icon">💡</span>
+        <div class="callout warn">
+            <span class="callout-icon">⚠️</span>
             <div class="callout-body">
-                <div class="callout-title" data-ar="القاعدة الذهبية: لا تقفز بين الخطوات" data-en="The Golden Rule: Don't Skip Steps">القاعدة الذهبية: لا تقفز بين الخطوات</div>
-                <div class="callout-text" data-ar="كل خطوة في هذا المسار تبني على ما قبلها. لو حاولت تعلّم Kubernetes قبل Linux، ستضيع وقتك. اتبع الترقيم بالضبط من ١ إلى ١٤." data-en="Every step builds on what came before. If you try learning Kubernetes before Linux, you'll waste time. Follow the numbering exactly from 1 to 14.">كل خطوة في هذا المسار تبني على ما قبلها. لو حاولت تعلّم Kubernetes قبل Linux، ستضيع وقتك. اتبع الترقيم بالضبط من ١ إلى ١٤.</div>
+                <div class="callout-title" data-ar="القاعدة الذهبية: الأساسيات قبل الأدوات" data-en="The Golden Rule: Fundamentals Before Tools">القاعدة الذهبية: الأساسيات قبل الأدوات</div>
+                <div class="callout-text" data-ar="الأدوات تتغير كل سنة، لكن Linux والشبكات وGit لا تتغير. لو بدأت بـ Kubernetes قبل فهم Linux وDocker، ستضيع. اتبع الترقيم من ١ إلى ١٤." data-en="Tools change every year, but Linux, networking and Git don't. If you start with Kubernetes before understanding Linux and Docker, you'll get lost. Follow the numbering from 1 to 14.">الأدوات تتغير كل سنة، لكن Linux والشبكات وGit لا تتغير. لو بدأت بـ Kubernetes قبل فهم Linux وDocker، ستضيع. اتبع الترقيم من ١ إلى ١٤.</div>
             </div>
         </div>
 
         <div class="timeline-compare">
             <div class="tl-card">
-                <div class="tl-card-title" data-ar="🐢 وتيرة بطيئة وثابتة" data-en="🐢 Slow & Steady Pace">🐢 وتيرة بطيئة وثابتة</div>
-                <div class="tl-card-time" style="color:var(--blue2)">8–9 <span style="font-size:1rem" data-ar="أشهر" data-en="months">أشهر</span></div>
-                <div class="tl-card-desc" data-ar="ساعتان يومياً، ٧ أيام في الأسبوع، بلا انقطاع. هذا هو التقدير الأمثل لشخص بدون أي خبرة." data-en="2 hours/day, 7 days/week, consistently. This is the optimal estimate for someone with zero experience.">ساعتان يومياً، ٧ أيام في الأسبوع، بلا انقطاع. هذا هو التقدير الأمثل لشخص بدون أي خبرة.</div>
+                <div class="tl-card-title" data-ar="🐢 وتيرة بطيئة وثابتة" data-en="🐢 Slow &amp; Steady Pace">🐢 وتيرة بطيئة وثابتة</div>
+                <div class="tl-card-time" style="color:var(--blue2)">10–12 <span style="font-size:1rem" data-ar="شهر" data-en="months">شهر</span></div>
+                <div class="tl-card-desc" data-ar="ساعتان يومياً بلا انقطاع. DevOps يغطي أدوات أكثر من مسار الكلاود، لذلك يحتاج وقتاً أطول قليلاً." data-en="2 hours a day, consistently. DevOps covers more tools than the cloud path, so it takes a little longer.">ساعتان يومياً بلا انقطاع. DevOps يغطي أدوات أكثر من مسار الكلاود، لذلك يحتاج وقتاً أطول قليلاً.</div>
             </div>
             <div class="tl-card featured">
-                <div class="tl-card-title" data-ar="✅ الأهم: الاستمرارية" data-en="✅ What Matters Most: Consistency">✅ الأهم: الاستمرارية</div>
-                <div class="tl-card-time" style="color:var(--green2)">2 <span style="font-size:1rem" data-ar="ساعة/يوم" data-en="hrs/day">ساعة/يوم</span></div>
-                <div class="tl-card-desc" data-ar="ساعتان كل يوم أفضل من ١٤ ساعة في يوم واحد بالأسبوع. الدماغ يتعلم بالتكرار المنتظم، لا بالحشو." data-en="2 hours every day beats 14 hours once a week. The brain learns through regular repetition, not cramming.">ساعتان كل يوم أفضل من ١٤ ساعة في يوم واحد بالأسبوع. الدماغ يتعلم بالتكرار المنتظم، لا بالحشو.</div>
-            </div>
-        </div>
-
-        <div class="callout success">
-            <span class="callout-icon">🎯</span>
-            <div class="callout-body">
-                <div class="callout-title" data-ar="كيف تستخدم هذا الموقع؟" data-en="How to Use This Site">كيف تستخدم هذا الموقع؟</div>
-                <div class="callout-text" data-ar="انزل لقسم 'المسار' وابدأ بالخطوة رقم ١. لكل خطوة اسمها بالعربي والإنجليزي حتى تبحث عنها بسهولة في يوتيوب أو Udemy. لا تنتقل للخطوة التالية حتى تشعر بالراحة في الحالية." data-en="Scroll to the 'Path' section and start at Step 1. Each step has its name in both Arabic and English so you can search for it easily on YouTube or Udemy. Don't move to the next step until you feel comfortable with the current one.">انزل لقسم 'المسار' وابدأ بالخطوة رقم ١. لكل خطوة اسمها بالعربي والإنجليزي حتى تبحث عنها بسهولة في يوتيوب أو Udemy. لا تنتقل للخطوة التالية حتى تشعر بالراحة في الحالية.</div>
+                <div class="tl-card-title" data-ar="✅ الأهم: البناء العملي" data-en="✅ What Matters Most: Building">✅ الأهم: البناء العملي</div>
+                <div class="tl-card-time" style="color:var(--green2)">6 <span style="font-size:1rem" data-ar="مشاريع" data-en="projects">مشاريع</span></div>
+                <div class="tl-card-desc" data-ar="في DevOps، مشروع يعمل على GitHub أقوى من أي شهادة. ابنِ، اكسر، وأصلح." data-en="In DevOps, a working project on GitHub beats any certificate. Build it, break it, fix it.">في DevOps، مشروع يعمل على GitHub أقوى من أي شهادة. ابنِ، اكسر، وأصلح.</div>
             </div>
         </div>
     </section>
 
     <div class="full-divider"></div>
 
-    <!-- ══ THE PATH ══════════════════════════════════════════ -->
+    <!-- ══ PATH ══════════════════════════════════════════════ -->
     <section class="section section-accent-2 reveal" id="path">
         <div class="section-label" data-ar="المسار الكامل" data-en="THE FULL PATH">المسار الكامل</div>
-        <h2 class="section-title" data-ar="١٤ خطوة من الصفر إلى مهندس كلاود" data-en="14 Steps From Zero to Cloud Engineer">١٤ خطوة من الصفر إلى مهندس كلاود</h2>
-        <p class="section-sub" data-ar="هذا الترتيب مبني على أفضل الممارسات في سوق العمل، وهو التسلسل المنطقي الذي يظهر فعلياً في إعلانات وظائف مهندس الكلاود." data-en="This order is built on industry best practices — the logical sequence that actually appears in Cloud Engineer job postings.">هذا الترتيب مبني على أفضل الممارسات في سوق العمل، وهو التسلسل المنطقي الذي يظهر فعلياً في إعلانات وظائف مهندس الكلاود.</p>
+        <h2 class="section-title" data-ar="١٤ خطوة من الصفر إلى مهندس DevOps" data-en="14 Steps From Zero to DevOps Engineer">١٤ خطوة من الصفر إلى مهندس DevOps</h2>
+        <p class="section-sub" data-ar="الترتيب يتبع المهارات التي تظهر في إعلانات وظائف DevOps: الأساسيات، ثم الحاويات والأتمتة، ثم الكلاود وKubernetes والمراقبة." data-en="The order follows the skills in DevOps job postings: fundamentals first, then containers and automation, then cloud, Kubernetes and monitoring.">الترتيب يتبع المهارات التي تظهر في إعلانات وظائف DevOps: الأساسيات، ثم الحاويات والأتمتة، ثم الكلاود وKubernetes والمراقبة.</p>
 
         <div class="path-track">
             <!-- steps 1-14 -->
@@ -1207,10 +1186,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--blue);color:var(--blue2)">1</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="أساسيات تقنية المعلومات، الكلاود، TCP/IP، وDevOps" data-en="IT, Cloud, TCP/IP & DevOps Fundamentals">أساسيات تقنية المعلومات، الكلاود، TCP/IP، وDevOps</div>
-                        <span class="path-en-name">IT, Cloud, TCP/IP, and DevOps Fundamentals</span>
-                        <div class="path-desc" data-ar="نقطة الانطلاق. هنا تتعرّف على المفاهيم الأساسية: ما هو الكلاود؟ كيف تتواصل الشبكات؟ ما معنى DevOps؟ لا تحتاج خبرة سابقة لهذه الخطوة." data-en="Your starting point. Learn the core concepts: what is the cloud? How do networks communicate? What does DevOps mean? No prior experience needed for this step.">نقطة الانطلاق. هنا تتعرّف على المفاهيم الأساسية: ما هو الكلاود؟ كيف تتواصل الشبكات؟ ما معنى DevOps؟ لا تحتاج خبرة سابقة لهذه الخطوة.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ أسبوعان" data-en="⏱ 2 weeks">⏱ أسبوعان</span></div>
+                        <div class="path-title" data-ar="أساسيات تقنية المعلومات والشبكات وDevOps" data-en="IT, Networking & DevOps Fundamentals">أساسيات تقنية المعلومات والشبكات وDevOps</div>
+                        <span class="path-en-name">IT, Networking & DevOps Fundamentals</span>
+                        <div class="path-desc" data-ar="نقطة الانطلاق: كيف يعمل الكمبيوتر ونظام التشغيل، أساسيات الشبكات (IP، DNS، HTTP)، وما معنى DevOps ولماذا تحتاجه الشركات." data-en="Your starting point: how computers and operating systems work, networking basics (IP, DNS, HTTP), and what DevOps is and why companies need it.">نقطة الانطلاق: كيف يعمل الكمبيوتر ونظام التشغيل، أساسيات الشبكات (IP، DNS، HTTP)، وما معنى DevOps ولماذا تحتاجه الشركات.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">OS basics</span><span class="stack-tag">TCP/IP</span><span class="stack-tag">DNS</span><span class="stack-tag">HTTP</span><span class="stack-tag">OSI</span></div>
                     </div>
                 </div>
             </div>
@@ -1218,10 +1198,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--blue);color:var(--blue2)">2</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="مقدمة لخدمات AWS الأساسية للمبتدئين" data-en="AWS Core Services Introduction for Beginners">مقدمة لخدمات AWS الأساسية للمبتدئين</div>
-                        <span class="path-en-name">AWS Core Services Introduction</span>
-                        <div class="path-desc" data-ar="أول تعارف عملي مع AWS Console. ستتعلم EC2 وS3 وIAM وVPC على مستوى مبسّط." data-en="Your first hands-on introduction to the AWS Console. Learn EC2, S3, IAM, and VPC at a simplified level.">أول تعارف عملي مع AWS Console. ستتعلم EC2 وS3 وIAM وVPC على مستوى مبسّط.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ ٤ أسابيع" data-en="⏱ 4 weeks">⏱ ٤ أسابيع</span></div>
+                        <div class="path-title" data-ar="معسكر Linux وسطر الأوامر" data-en="Linux & Command Line Bootcamp">معسكر Linux وسطر الأوامر</div>
+                        <span class="path-en-name">Linux & Command Line Bootcamp</span>
+                        <div class="path-desc" data-ar="مهندس DevOps يعيش داخل Linux. تعلّم سطر الأوامر، الصلاحيات، إدارة الملفات والعمليات والخدمات (systemd)." data-en="A DevOps engineer lives inside Linux. Learn the command line, permissions, files, processes and services (systemd).">مهندس DevOps يعيش داخل Linux. تعلّم سطر الأوامر، الصلاحيات، إدارة الملفات والعمليات والخدمات (systemd).</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Shell</span><span class="stack-tag">Permissions</span><span class="stack-tag">systemd</span><span class="stack-tag">apt / dnf</span><span class="stack-tag">SSH</span></div>
                     </div>
                 </div>
             </div>
@@ -1229,10 +1210,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--teal);color:var(--teal2)">3</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="معسكر Linux للمبتدئين" data-en="Linux Bootcamp for Beginners">معسكر Linux للمبتدئين</div>
-                        <span class="path-en-name">Linux Bootcamp for Beginners</span>
-                        <div class="path-desc" data-ar="كل سيرفر كلاود تقريباً يعمل بـ Linux. تعلّم سطر الأوامر، الصلاحيات، إدارة الملفات والعمليات." data-en="Almost every cloud server runs Linux. Learn the command line, permissions, file and process management.">كل سيرفر كلاود تقريباً يعمل بـ Linux. تعلّم سطر الأوامر، الصلاحيات، إدارة الملفات والعمليات.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ أسبوعان" data-en="⏱ 2 weeks">⏱ أسبوعان</span></div>
+                        <div class="path-title" data-ar="إتقان Bash Scripting" data-en="Bash Scripting Mastery">إتقان Bash Scripting</div>
+                        <span class="path-en-name">Bash Scripting Mastery</span>
+                        <div class="path-desc" data-ar="حوّل الأوامر اليدوية إلى سكريبتات تؤتمت المهام المتكررة. هذه أول خطوة في عقلية الأتمتة." data-en="Turn manual commands into scripts that automate repetitive tasks. Your first step into the automation mindset.">حوّل الأوامر اليدوية إلى سكريبتات تؤتمت المهام المتكررة. هذه أول خطوة في عقلية الأتمتة.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Variables</span><span class="stack-tag">Loops</span><span class="stack-tag">Functions</span><span class="stack-tag">cron</span></div>
                     </div>
                 </div>
             </div>
@@ -1240,10 +1222,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--teal);color:var(--teal2)">4</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="إتقان Bash Scripting" data-en="Bash Scripting Mastery">إتقان Bash Scripting</div>
-                        <span class="path-en-name">Bash Scripting Mastery</span>
-                        <div class="path-desc" data-ar="بعد أن تتعلّم أوامر Linux، تبدأ بكتابة سكريبتات تؤتمت المهام المتكررة. أول خطوة نحو الأتمتة." data-en="After learning Linux commands, you start writing scripts that automate repetitive tasks. First step toward automation.">بعد أن تتعلّم أوامر Linux، تبدأ بكتابة سكريبتات تؤتمت المهام المتكررة. أول خطوة نحو الأتمتة.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ أسبوعان" data-en="⏱ 2 weeks">⏱ أسبوعان</span></div>
+                        <div class="path-title" data-ar="إتقان Git وGitHub" data-en="Git & GitHub Mastery">إتقان Git وGitHub</div>
+                        <span class="path-en-name">Git & GitHub Mastery</span>
+                        <div class="path-desc" data-ar="كل شيء في DevOps يبدأ من Git: الكود، الإعدادات، وخطوط النشر. تعلّم الفروع (branches) وطلبات الدمج (Pull Requests)." data-en="Everything in DevOps starts from Git: code, config, and pipelines. Learn branches and Pull Requests.">كل شيء في DevOps يبدأ من Git: الكود، الإعدادات، وخطوط النشر. تعلّم الفروع (branches) وطلبات الدمج (Pull Requests).</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">commit</span><span class="stack-tag">branch</span><span class="stack-tag">merge</span><span class="stack-tag">Pull Request</span><span class="stack-tag">Conflicts</span></div>
                     </div>
                 </div>
             </div>
@@ -1251,10 +1234,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--teal);color:var(--teal2)">5</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="إتقان Git" data-en="Git Mastery">إتقان Git</div>
-                        <span class="path-en-name">Git Mastery</span>
-                        <div class="path-desc" data-ar="من هذه النقطة فصاعداً، كل كود تكتبه يجب أن يكون تحت التحكم بالإصدارات. ابدأ بناء سجلّك الآن." data-en="From this point forward, every piece of code you write should be under version control. Start building your history now.">من هذه النقطة فصاعداً، كل كود تكتبه يجب أن يكون تحت التحكم بالإصدارات. ابدأ بناء سجلّك الآن.</div>
+                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="اختر واحدة" data-en="CHOOSE ONE">اختر واحدة</span><span class="path-weeks" data-ar="⏱ ٤ أسابيع" data-en="⏱ 4 weeks">⏱ ٤ أسابيع</span></div>
+                        <div class="path-title" data-ar="لغة برمجة: Python — أو — Go" data-en="Programming Language: Python — OR — Go">لغة برمجة: Python — أو — Go</div>
+                        <span class="path-en-name">Programming Language: Python — OR — Go</span>
+                        <div class="path-desc" data-ar="لا تحتاج أن تكون مبرمجاً محترفاً، لكن تحتاج كتابة أدوات وسكريبتات أتمتة. Python الأسهل للبداية." data-en="You don't need to be a pro developer, but you do need to write automation tools and scripts. Python is the easiest start.">لا تحتاج أن تكون مبرمجاً محترفاً، لكن تحتاج كتابة أدوات وسكريبتات أتمتة. Python الأسهل للبداية.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Python basics</span><span class="stack-tag">JSON / YAML</span><span class="stack-tag">requests</span><span class="stack-tag">venv</span></div>
                     </div>
                 </div>
             </div>
@@ -1262,10 +1246,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--green);color:var(--green2)">6</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="أتمتة AWS باستخدام Python" data-en="AWS Cloud Automation Using Python">أتمتة AWS باستخدام Python</div>
-                        <span class="path-en-name">AWS Cloud Automation Using Python</span>
-                        <div class="path-desc" data-ar="الآن تربط Python بـ AWS عبر مكتبة boto3. تتعلم كتابة سكريبتات تتحكم بموارد AWS تلقائياً." data-en="Now you connect Python to AWS via the boto3 library. Learn to write scripts that automatically control AWS resources.">الآن تربط Python بـ AWS عبر مكتبة boto3. تتعلم كتابة سكريبتات تتحكم بموارد AWS تلقائياً.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ ٣ أسابيع" data-en="⏱ 3 weeks">⏱ ٣ أسابيع</span></div>
+                        <div class="path-title" data-ar="الشبكات والأمان وخوادم الويب (Nginx)" data-en="Networking, Security & Web Servers (Nginx)">الشبكات والأمان وخوادم الويب (Nginx)</div>
+                        <span class="path-en-name">Networking, Security & Web Servers (Nginx)</span>
+                        <div class="path-desc" data-ar="تعمّق في DNS وHTTPS وشهادات SSL/TLS وSSH والجدران النارية، وتعلّم تشغيل Nginx كخادم ويب وموازن أحمال (Reverse Proxy)." data-en="Go deeper into DNS, HTTPS, SSL/TLS certificates, SSH and firewalls, and learn to run Nginx as a web server and reverse proxy.">تعمّق في DNS وHTTPS وشهادات SSL/TLS وSSH والجدران النارية، وتعلّم تشغيل Nginx كخادم ويب وموازن أحمال (Reverse Proxy).</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">DNS</span><span class="stack-tag">TLS</span><span class="stack-tag">Firewall</span><span class="stack-tag">Nginx</span><span class="stack-tag">Load Balancing</span></div>
                     </div>
                 </div>
             </div>
@@ -1273,10 +1258,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--green);color:var(--green2)">7</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="YAML للمبتدئين" data-en="YAML for Beginners">YAML للمبتدئين</div>
-                        <span class="path-en-name">YAML for Beginners</span>
-                        <div class="path-desc" data-ar="خطوة قصيرة لكنها ضرورية. YAML هي اللغة التي تُكتب بها إعدادات Docker وKubernetes وCI/CD." data-en="A short but essential step. YAML is the language used to configure Docker, Kubernetes, and CI/CD.">خطوة قصيرة لكنها ضرورية. YAML هي اللغة التي تُكتب بها إعدادات Docker وKubernetes وCI/CD.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ ٣ أسابيع" data-en="⏱ 3 weeks">⏱ ٣ أسابيع</span></div>
+                        <div class="path-title" data-ar="إتقان Docker وDocker Compose" data-en="Docker & Docker Compose Mastery">إتقان Docker وDocker Compose</div>
+                        <span class="path-en-name">Docker & Docker Compose Mastery</span>
+                        <div class="path-desc" data-ar="غلّف التطبيقات في حاويات تعمل بنفس الطريقة في أي مكان، وشغّل تطبيقاً من عدة خدمات بـ Docker Compose." data-en="Package apps into containers that run the same everywhere, and run multi-service apps with Docker Compose.">غلّف التطبيقات في حاويات تعمل بنفس الطريقة في أي مكان، وشغّل تطبيقاً من عدة خدمات بـ Docker Compose.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Dockerfile</span><span class="stack-tag">Images</span><span class="stack-tag">Volumes</span><span class="stack-tag">Networks</span><span class="stack-tag">Compose</span></div>
                     </div>
                 </div>
             </div>
@@ -1284,10 +1270,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--green);color:var(--green2)">8</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="إتقان Docker" data-en="Docker Mastery">إتقان Docker</div>
-                        <span class="path-en-name">Docker Mastery</span>
-                        <div class="path-desc" data-ar="الحاويات هي الطريقة الحديثة لتشغيل التطبيقات. تتعلم بناء صور Docker، تشغيل حاويات، وربطها ببعضها." data-en="Containers are the modern way to run applications. Learn to build Docker images, run containers, and connect them.">الحاويات هي الطريقة الحديثة لتشغيل التطبيقات. تتعلم بناء صور Docker، تشغيل حاويات، وربطها ببعضها.</div>
+                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="اختر واحدة" data-en="CHOOSE ONE">اختر واحدة</span><span class="path-weeks" data-ar="⏱ ٣ أسابيع" data-en="⏱ 3 weeks">⏱ ٣ أسابيع</span></div>
+                        <div class="path-title" data-ar="CI/CD باستخدام GitHub Actions — أو — GitLab CI — أو — Jenkins" data-en="CI/CD with GitHub Actions — OR — GitLab CI — OR — Jenkins">CI/CD باستخدام GitHub Actions — أو — GitLab CI — أو — Jenkins</div>
+                        <span class="path-en-name">CI/CD with GitHub Actions — OR — GitLab CI — OR — Jenkins</span>
+                        <div class="path-desc" data-ar="قلب DevOps. ابنِ خطاً يختبر الكود ويبني صورة Docker وينشرها تلقائياً عند كل رفع للكود." data-en="The heart of DevOps. Build a pipeline that tests code, builds a Docker image, and deploys it automatically on every push.">قلب DevOps. ابنِ خطاً يختبر الكود ويبني صورة Docker وينشرها تلقائياً عند كل رفع للكود.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">GitHub Actions</span><span class="stack-tag">Build & Test</span><span class="stack-tag">Secrets</span><span class="stack-tag">Registry</span></div>
                     </div>
                 </div>
             </div>
@@ -1295,10 +1282,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--purple);color:var(--purple2)">9</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span></div>
-                        <div class="path-title" data-ar="إتقان Kubernetes" data-en="Kubernetes Mastery">إتقان Kubernetes</div>
-                        <span class="path-en-name">Kubernetes Mastery</span>
-                        <div class="path-desc" data-ar="بعد إتقان حاوية واحدة، تتعلم إدارة مئات الحاويات معاً بـ Kubernetes. يستخدمه معظم الشركات الكبيرة." data-en="After mastering a single container, learn to manage hundreds of them together with Kubernetes. Used by most large companies.">بعد إتقان حاوية واحدة، تتعلم إدارة مئات الحاويات معاً بـ Kubernetes. يستخدمه معظم الشركات الكبيرة.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="شهادة" data-en="CERTIFICATE">شهادة</span><span class="path-weeks" data-ar="⏱ ٦ أسابيع" data-en="⏱ 6 weeks">⏱ ٦ أسابيع</span></div>
+                        <div class="path-title" data-ar="شهادة: AWS Solutions Architect Associate" data-en="CERTIFICATE: AWS Solutions Architect Associate">شهادة: AWS Solutions Architect Associate</div>
+                        <span class="path-en-name">CERTIFICATE: AWS Solutions Architect Associate</span>
+                        <div class="path-desc" data-ar="تعلّم مزوّد كلاود واحد جيداً: EC2 وS3 وIAM وVPC وRDS. AWS هو الأكثر طلباً في إعلانات DevOps." data-en="Learn one cloud provider well: EC2, S3, IAM, VPC and RDS. AWS is the most requested in DevOps job postings.">تعلّم مزوّد كلاود واحد جيداً: EC2 وS3 وIAM وVPC وRDS. AWS هو الأكثر طلباً في إعلانات DevOps.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">EC2</span><span class="stack-tag">S3</span><span class="stack-tag">IAM</span><span class="stack-tag">VPC</span><span class="stack-tag">RDS</span><span class="stack-tag">CloudWatch</span></div>
                     </div>
                 </div>
             </div>
@@ -1306,10 +1294,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--amber);color:var(--amber2)">10</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="شهادة" data-en="CERTIFICATE">شهادة</span></div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="شهادة" data-en="CERTIFICATE">شهادة</span><span class="path-weeks" data-ar="⏱ ٤ أسابيع" data-en="⏱ 4 weeks">⏱ ٤ أسابيع</span></div>
                         <div class="path-title" data-ar="شهادة: Terraform Certified Associate" data-en="CERTIFICATE: Terraform Certified Associate">شهادة: Terraform Certified Associate</div>
-                        <span class="path-en-name">Terraform Certified Associate</span>
-                        <div class="path-desc" data-ar="أول شهادة في مسارك. Terraform هي اللغة التي يكتب بها مهندس الكلاود البنية التحتية ككود." data-en="Your first certification. Terraform is the language cloud engineers use to write infrastructure as code.">أول شهادة في مسارك. Terraform هي اللغة التي يكتب بها مهندس الكلاود البنية التحتية ككود.</div>
+                        <span class="path-en-name">CERTIFICATE: Terraform Certified Associate</span>
+                        <div class="path-desc" data-ar="البنية التحتية ككود (IaC). بدل النقر في لوحة التحكم، تكتب السيرفرات والشبكات ككود قابل للمراجعة والتكرار." data-en="Infrastructure as Code (IaC). Instead of clicking in the console, you write servers and networks as reviewable, repeatable code.">البنية التحتية ككود (IaC). بدل النقر في لوحة التحكم، تكتب السيرفرات والشبكات ككود قابل للمراجعة والتكرار.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Providers</span><span class="stack-tag">State</span><span class="stack-tag">Modules</span><span class="stack-tag">Variables</span><span class="stack-tag">plan / apply</span></div>
                     </div>
                 </div>
             </div>
@@ -1317,10 +1306,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--amber);color:var(--amber2)">11</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag must-color" data-ar="شهادة" data-en="CERTIFICATE">شهادة</span></div>
-                        <div class="path-title" data-ar="شهادة: AWS Solutions Architect Associate" data-en="CERTIFICATE: AWS Solutions Architect Associate">شهادة: AWS Solutions Architect Associate</div>
-                        <span class="path-en-name">AWS Solutions Architect Associate (SAA-C03)</span>
-                        <div class="path-desc" data-ar="الشهادة الأكثر طلباً في سوق الكلاود عالمياً. تُثبت قدرتك على تصميم بنية تحتية كاملة على AWS." data-en="The most in-demand certification globally. Proves you can design a complete AWS infrastructure.">الشهادة الأكثر طلباً في سوق الكلاود عالمياً. تُثبت قدرتك على تصميم بنية تحتية كاملة على AWS.</div>
+                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="موصى بها بشدة" data-en="HIGHLY RECOMMENDED">موصى بها بشدة</span><span class="path-weeks" data-ar="⏱ أسبوعان" data-en="⏱ 2 weeks">⏱ أسبوعان</span></div>
+                        <div class="path-title" data-ar="إدارة الإعدادات بـ Ansible" data-en="Configuration Management with Ansible">إدارة الإعدادات بـ Ansible</div>
+                        <span class="path-en-name">Configuration Management with Ansible</span>
+                        <div class="path-desc" data-ar="اضبط إعدادات عشرات السيرفرات دفعة واحدة: تثبيت البرامج، المستخدمين، والملفات، بدون الدخول لكل سيرفر." data-en="Configure dozens of servers at once: packages, users and files, without logging into each server.">اضبط إعدادات عشرات السيرفرات دفعة واحدة: تثبيت البرامج، المستخدمين، والملفات، بدون الدخول لكل سيرفر.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Inventory</span><span class="stack-tag">Playbooks</span><span class="stack-tag">Roles</span><span class="stack-tag">Jinja2</span></div>
                     </div>
                 </div>
             </div>
@@ -1328,10 +1318,11 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--blue);color:var(--blue2)">12</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="اختر واحدة" data-en="CHOOSE ONE">اختر واحدة</span></div>
-                        <div class="path-title" data-ar="CI/CD باستخدام Jenkins & GitHub Actions — أو — GitLab CI/CD" data-en="CI/CD using Jenkins & GitHub Actions — OR — GitLab CI/CD">CI/CD باستخدام Jenkins & GitHub Actions — أو — GitLab CI/CD</div>
-                        <span class="path-en-name">12-A) Jenkins + GitHub Actions  |  12-B) GitLab CI/CD</span>
-                        <div class="path-desc" data-ar="تتعلم بناء خطوط أتمتة كاملة: من رفع الكود إلى نشره في الإنتاج بدون أي تدخل يدوي." data-en="Learn to build complete automation pipelines: from code commit to production deployment with zero manual steps.">تتعلم بناء خطوط أتمتة كاملة: من رفع الكود إلى نشره في الإنتاج بدون أي تدخل يدوي.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="شهادة" data-en="CERTIFICATE">شهادة</span><span class="path-weeks" data-ar="⏱ ٦ أسابيع" data-en="⏱ 6 weeks">⏱ ٦ أسابيع</span></div>
+                        <div class="path-title" data-ar="شهادة: Kubernetes (CKA) + Helm" data-en="CERTIFICATE: Kubernetes (CKA) + Helm">شهادة: Kubernetes (CKA) + Helm</div>
+                        <span class="path-en-name">CERTIFICATE: Kubernetes (CKA) + Helm</span>
+                        <div class="path-desc" data-ar="أدِر مئات الحاويات بـ Kubernetes، وغلّف تطبيقاتك بـ Helm. شهادة CKA عملية وتحظى باحترام كبير." data-en="Run hundreds of containers with Kubernetes, and package your apps with Helm. The CKA exam is hands-on and highly respected.">أدِر مئات الحاويات بـ Kubernetes، وغلّف تطبيقاتك بـ Helm. شهادة CKA عملية وتحظى باحترام كبير.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Pods</span><span class="stack-tag">Deployments</span><span class="stack-tag">Services</span><span class="stack-tag">Ingress</span><span class="stack-tag">Helm</span><span class="stack-tag">kubectl</span></div>
                     </div>
                 </div>
             </div>
@@ -1339,21 +1330,23 @@
                 <div class="path-spine"><div class="path-num" style="border-color:var(--red);color:#FCA5A5">13</div><div class="path-line"></div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="موصى بها بشدة" data-en="HIGHLY RECOMMENDED">موصى بها بشدة</span></div>
-                        <div class="path-title" data-ar="شهادة RHCE + Ansible على AWS" data-en="RHCE + Ansible on AWS">شهادة RHCE + Ansible على AWS</div>
-                        <span class="path-en-name">Red Hat Certified Engineer (RHCE) + Ansible</span>
-                        <div class="path-desc" data-ar="تجمع بين إدارة Linux على مستوى احترافي وأتمتة الإعدادات بـ Ansible. ظهرت في إعلانات وظائف مهندس الكلاود." data-en="Combines professional-level Linux administration with Ansible automation. Appeared in Cloud Engineer job postings.">تجمع بين إدارة Linux على مستوى احترافي وأتمتة الإعدادات بـ Ansible. ظهرت في إعلانات وظائف مهندس الكلاود.</div>
+                        <div class="path-card-top"><span class="path-tag must-color" data-ar="أساسي" data-en="ESSENTIAL">أساسي</span><span class="path-weeks" data-ar="⏱ ٣ أسابيع" data-en="⏱ 3 weeks">⏱ ٣ أسابيع</span></div>
+                        <div class="path-title" data-ar="المراقبة والسجلات: Prometheus وGrafana وLoki" data-en="Monitoring & Logging: Prometheus, Grafana & Loki">المراقبة والسجلات: Prometheus وGrafana وLoki</div>
+                        <span class="path-en-name">Monitoring & Logging: Prometheus, Grafana & Loki</span>
+                        <div class="path-desc" data-ar="لا يكفي أن يعمل النظام، يجب أن تعرف متى يتعطل ولماذا. تعلّم المقاييس، اللوحات، التنبيهات، وجمع السجلات." data-en="It's not enough that the system runs; you need to know when and why it breaks. Learn metrics, dashboards, alerts and log collection.">لا يكفي أن يعمل النظام، يجب أن تعرف متى يتعطل ولماذا. تعلّم المقاييس، اللوحات، التنبيهات، وجمع السجلات.</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Prometheus</span><span class="stack-tag">Grafana</span><span class="stack-tag">Alertmanager</span><span class="stack-tag">Loki</span><span class="stack-tag">SLOs</span></div>
                     </div>
                 </div>
             </div>
             <div class="path-step reveal">
-                <div class="path-spine"><div class="path-num" style="border-color:var(--text3);color:var(--text3)">14</div></div>
+                <div class="path-spine"><div class="path-num" style="border-color:var(--green);color:var(--green2)">14</div></div>
                 <div class="path-content">
                     <div class="path-card">
-                        <div class="path-card-top"><span class="path-tag optional-color" data-ar="اختيارية" data-en="OPTIONAL">اختيارية</span></div>
-                        <div class="path-title" data-ar="اختيارية: Azure Fundamentals (AZ-900)" data-en="OPTIONAL: Azure Fundamentals (AZ-900)">اختيارية: Azure Fundamentals (AZ-900)</div>
-                        <span class="path-en-name">OPTIONAL: Azure Fundamentals (AZ-900)</span>
-                        <div class="path-desc" data-ar="بعد إتمام كل ما سبق، إضافة اختيارية تُظهر معرفتك بمزوّد كلاود آخر. أضفها فقط بعد إتقان AWS." data-en="After completing everything above, an optional addition to show knowledge of a second cloud provider. Add only after mastering AWS.">بعد إتمام كل ما سبق، إضافة اختيارية تُظهر معرفتك بمزوّد كلاود آخر. أضفها فقط بعد إتقان AWS.</div>
+                        <div class="path-card-top"><span class="path-tag recommended-color" data-ar="موصى بها بشدة" data-en="HIGHLY RECOMMENDED">موصى بها بشدة</span><span class="path-weeks" data-ar="⏱ ٣ أسابيع" data-en="⏱ 3 weeks">⏱ ٣ أسابيع</span></div>
+                        <div class="path-title" data-ar="GitOps وDevSecOps: Argo CD وTrivy وإدارة الأسرار" data-en="GitOps & DevSecOps: Argo CD, Trivy & Secrets">GitOps وDevSecOps: Argo CD وTrivy وإدارة الأسرار</div>
+                        <span class="path-en-name">GitOps & DevSecOps: Argo CD, Trivy & Secrets</span>
+                        <div class="path-desc" data-ar="المستوى المتقدم: النشر عبر Git بـ Argo CD، فحص الصور أمنياً بـ Trivy، وحفظ كلمات المرور بأمان (Vault أو AWS Secrets Manager)." data-en="The advanced level: deploy through Git with Argo CD, scan images with Trivy, and store secrets safely (Vault or AWS Secrets Manager).">المستوى المتقدم: النشر عبر Git بـ Argo CD، فحص الصور أمنياً بـ Trivy، وحفظ كلمات المرور بأمان (Vault أو AWS Secrets Manager).</div>
+                        <div class="project-stack path-topics"><span class="stack-tag">Argo CD</span><span class="stack-tag">Trivy</span><span class="stack-tag">Vault</span><span class="stack-tag">Image Scanning</span></div>
                     </div>
                 </div>
             </div>
@@ -1363,7 +1356,7 @@
             <span class="callout-icon">🚀</span>
             <div class="callout-body">
                 <div class="callout-title" data-ar="بعد إنجاز هذا المسار" data-en="After Completing This Path">بعد إنجاز هذا المسار</div>
-                <div class="callout-text" data-ar="يمكنك البدء بتقديم طلبات التوظيف خلال ٦–٩ أشهر. بعد الخطوة ١١ (AWS SAA) أنت جاهز لبدء التقديم بثقة." data-en="You can start applying for jobs within 6–9 months. After Step 11 (AWS SAA) you're ready to apply with confidence.">يمكنك البدء بتقديم طلبات التوظيف خلال ٦–٩ أشهر. بعد الخطوة ١١ (AWS SAA) أنت جاهز لبدء التقديم بثقة.</div>
+                <div class="callout-text" data-ar="بعد الخطوة ١٠ ومعك ٣ مشاريع، ابدأ التقديم على وظائف Junior DevOps. أكمل باقي الخطوات وأنت تبحث عن عمل." data-en="After Step 10 with 3 projects, start applying for Junior DevOps roles. Finish the remaining steps while you job hunt.">بعد الخطوة ١٠ ومعك ٣ مشاريع، ابدأ التقديم على وظائف Junior DevOps. أكمل باقي الخطوات وأنت تبحث عن عمل.</div>
             </div>
         </div>
     </section>
@@ -1374,20 +1367,20 @@
     <section class="section section-accent-3 reveal" id="glossary">
         <div class="section-label" data-ar="قاموس المصطلحات" data-en="GLOSSARY">قاموس المصطلحات</div>
         <h2 class="section-title" data-ar="لا تعرف هذه الكلمات؟ ابدأ هنا" data-en="Don't Know These Words? Start Here">لا تعرف هذه الكلمات؟ ابدأ هنا</h2>
-        <p class="section-sub" data-ar="إذا قرأت كلمة في الأعلى ولم تفهمها، رجّع لهنا. كل مصطلح بشرح مبسّط." data-en="If you read a word above and didn't understand it, come back here. Every term explained simply.">إذا قرأت كلمة في الأعلى ولم تفهمها، رجّع لهنا. كل مصطلح بشرح مبسّط.</p>
+        <p class="section-sub" data-ar="مصطلحات DevOps الأكثر استخداماً، بشرح مبسّط." data-en="The most common DevOps terms, explained simply.">مصطلحات DevOps الأكثر استخداماً، بشرح مبسّط.</p>
         <div class="glossary-grid">
-            <div class="gloss-card"><div class="gloss-term">Cloud / الكلاود</div><div class="gloss-def" data-ar="سيرفرات ضخمة مملوكة لشركات مثل Amazon، تستأجرها الشركات بدل شراء أجهزتها." data-en="Servers owned by companies like Amazon, rented instead of buying hardware.">سيرفرات ضخمة مملوكة لشركات مثل Amazon، تستأجرها الشركات بدل شراء أجهزتها.</div></div>
-            <div class="gloss-card"><div class="gloss-term">AWS</div><div class="gloss-def" data-ar="Amazon Web Services — خدمة الكلاود التابعة لأمازون، الأكثر استخداماً." data-en="Amazon Web Services — the most widely used cloud service.">Amazon Web Services — خدمة الكلاود التابعة لأمازون، الأكثر استخداماً.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Linux</div><div class="gloss-def" data-ar="نظام تشغيل مفتوح المصدر، تعمل عليه أغلب سيرفرات الكلاود." data-en="Open-source operating system that runs most cloud servers.">نظام تشغيل مفتوح المصدر، تعمل عليه أغلب سيرفرات الكلاود.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Bash</div><div class="gloss-def" data-ar="لغة كتابة الأوامر في Linux، تستخدم لأتمتة المهام المتكررة." data-en="Command language in Linux, used for automating repetitive tasks.">لغة كتابة الأوامر في Linux، تستخدم لأتمتة المهام المتكررة.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Git</div><div class="gloss-def" data-ar="برنامج لإدارة إصدارات الكود وحفظ تاريخ التغييرات." data-en="Version control system to track code changes.">برنامج لإدارة إصدارات الكود وحفظ تاريخ التغييرات.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Python / boto3</div><div class="gloss-def" data-ar="لغة برمجة سهلة، ومكتبتها boto3 تتحكم بـ AWS برمجياً." data-en="Easy programming language; boto3 library controls AWS programmatically.">لغة برمجة سهلة، ومكتبتها boto3 تتحكم بـ AWS برمجياً.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Docker</div><div class="gloss-def" data-ar="تغليف التطبيق مع احتياجاته ليعمل في أي مكان." data-en="Packaging apps with dependencies to run anywhere.">تغليف التطبيق مع احتياجاته ليعمل في أي مكان.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Kubernetes</div><div class="gloss-def" data-ar="إدارة وتشغيل مئات الحاويات تلقائياً." data-en="Orchestrating hundreds of containers automatically.">إدارة وتشغيل مئات الحاويات تلقائياً.</div></div>
-            <div class="gloss-card"><div class="gloss-term">Terraform</div><div class="gloss-def" data-ar="بناء البنية التحتية (سيرفرات، شبكات) عن طريق كتابة كود." data-en="Building infrastructure (servers, networks) by writing code.">بناء البنية التحتية (سيرفرات، شبكات) عن طريق كتابة كود.</div></div>
-            <div class="gloss-card"><div class="gloss-term">CI/CD</div><div class="gloss-def" data-ar="أتمتة نقل الكود من التطوير إلى الإنتاج (بناء، اختبار، نشر)." data-en="Automating code from development to production (build, test, deploy).">أتمتة نقل الكود من التطوير إلى الإنتاج (بناء، اختبار، نشر).</div></div>
-            <div class="gloss-card"><div class="gloss-term">Ansible</div><div class="gloss-def" data-ar="ضبط إعدادات مئات السيرفرات دفعة واحدة." data-en="Configuring hundreds of servers at once.">ضبط إعدادات مئات السيرفرات دفعة واحدة.</div></div>
-            <div class="gloss-card"><div class="gloss-term">YAML</div><div class="gloss-def" data-ar="لغة كتابة الإعدادات المستخدمة في Docker وKubernetes وCI/CD." data-en="Configuration language used in Docker, Kubernetes, and CI/CD.">لغة كتابة الإعدادات المستخدمة في Docker وKubernetes وCI/CD.</div></div>
+            <div class="gloss-card"><div class="gloss-term">DevOps</div><div class="gloss-def" data-ar="ثقافة وطريقة عمل تجمع المطوّرين وفريق التشغيل لتسليم البرامج بسرعة وثبات." data-en="A culture and way of working that joins developers and operations to ship software fast and reliably.">ثقافة وطريقة عمل تجمع المطوّرين وفريق التشغيل لتسليم البرامج بسرعة وثبات.</div></div>
+            <div class="gloss-card"><div class="gloss-term">CI/CD</div><div class="gloss-def" data-ar="الدمج والنشر المستمر: أتمتة البناء والاختبار والنشر عند كل تغيير في الكود." data-en="Continuous Integration/Delivery: automating build, test and deploy on every code change.">الدمج والنشر المستمر: أتمتة البناء والاختبار والنشر عند كل تغيير في الكود.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Pipeline</div><div class="gloss-def" data-ar="سلسلة خطوات آلية يمر بها الكود من الرفع حتى الإنتاج." data-en="An automated chain of steps code goes through from commit to production.">سلسلة خطوات آلية يمر بها الكود من الرفع حتى الإنتاج.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Container / Docker</div><div class="gloss-def" data-ar="تغليف التطبيق مع كل احتياجاته ليعمل في أي مكان بنفس الطريقة." data-en="Packaging an app with everything it needs so it runs the same anywhere.">تغليف التطبيق مع كل احتياجاته ليعمل في أي مكان بنفس الطريقة.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Kubernetes</div><div class="gloss-def" data-ar="نظام يدير ويشغّل ويوسّع مئات الحاويات تلقائياً." data-en="A system that runs, manages and scales hundreds of containers automatically.">نظام يدير ويشغّل ويوسّع مئات الحاويات تلقائياً.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Helm</div><div class="gloss-def" data-ar="مدير حزم لـ Kubernetes، يغلّف التطبيق في حزمة واحدة قابلة لإعادة الاستخدام." data-en="A package manager for Kubernetes that bundles an app into one reusable chart.">مدير حزم لـ Kubernetes، يغلّف التطبيق في حزمة واحدة قابلة لإعادة الاستخدام.</div></div>
+            <div class="gloss-card"><div class="gloss-term">IaC / Terraform</div><div class="gloss-def" data-ar="البنية التحتية ككود: إنشاء السيرفرات والشبكات عن طريق ملفات كود." data-en="Infrastructure as Code: creating servers and networks from code files.">البنية التحتية ككود: إنشاء السيرفرات والشبكات عن طريق ملفات كود.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Ansible</div><div class="gloss-def" data-ar="أداة لضبط إعدادات عدة سيرفرات دفعة واحدة." data-en="A tool for configuring many servers at once.">أداة لضبط إعدادات عدة سيرفرات دفعة واحدة.</div></div>
+            <div class="gloss-card"><div class="gloss-term">GitOps</div><div class="gloss-def" data-ar="جعل Git المصدر الوحيد للحقيقة: أي تغيير في المستودع يُطبَّق على البيئة تلقائياً." data-en="Making Git the single source of truth: any change in the repo is applied to the environment automatically.">جعل Git المصدر الوحيد للحقيقة: أي تغيير في المستودع يُطبَّق على البيئة تلقائياً.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Observability</div><div class="gloss-def" data-ar="القدرة على فهم ما يحدث داخل النظام عبر المقاييس والسجلات والتتبّع." data-en="Understanding what happens inside a system through metrics, logs and traces.">القدرة على فهم ما يحدث داخل النظام عبر المقاييس والسجلات والتتبّع.</div></div>
+            <div class="gloss-card"><div class="gloss-term">Reverse Proxy / Nginx</div><div class="gloss-def" data-ar="خادم يستقبل الطلبات ويوزّعها على التطبيقات خلفه." data-en="A server that receives requests and forwards them to the apps behind it.">خادم يستقبل الطلبات ويوزّعها على التطبيقات خلفه.</div></div>
+            <div class="gloss-card"><div class="gloss-term">DevSecOps</div><div class="gloss-def" data-ar="دمج الأمان في كل مرحلة من خط CI/CD بدل تركه للنهاية." data-en="Building security into every stage of the CI/CD pipeline instead of leaving it to the end.">دمج الأمان في كل مرحلة من خط CI/CD بدل تركه للنهاية.</div></div>
         </div>
     </section>
 
@@ -1396,15 +1389,15 @@
     <!-- ══ PROJECTS ══════════════════════════════════════════ -->
     <section class="section section-accent-1 reveal" id="projects">
         <div class="section-label" data-ar="مشاريع للتطبيق" data-en="PRACTICE PROJECTS">مشاريع للتطبيق</div>
-        <h2 class="section-title" data-ar="مشاريع بسيطة لكل مرحلة" data-en="Simple Projects for Each Stage">مشاريع بسيطة لكل مرحلة</h2>
-        <p class="section-sub" data-ar="لا تنتظر حتى تنتهي من كل الخطوات. بعد كل ٣–٤ خطوات، ابنِ أحد هذه المشاريع." data-en="Don't wait until you finish every step. After every 3–4 steps, build one of these projects.">لا تنتظر حتى تنتهي من كل الخطوات. بعد كل ٣–٤ خطوات، ابنِ أحد هذه المشاريع.</p>
+        <h2 class="section-title" data-ar="مشاريع تبني بها ملفك على GitHub" data-en="Projects That Build Your GitHub Portfolio">مشاريع تبني بها ملفك على GitHub</h2>
+        <p class="section-sub" data-ar="كل مشروع يبني على الذي قبله. ارفعها كلها على GitHub مع ملف README واضح." data-en="Each project builds on the one before. Put them all on GitHub with a clear README.">كل مشروع يبني على الذي قبله. ارفعها كلها على GitHub مع ملف README واضح.</p>
         <div class="projects-grid">
-            <div class="project-card reveal"><div class="project-num">PROJECT / 01</div><div class="project-title" data-ar="سيرفر AWS أول مرة" data-en="Your First AWS Server">سيرفر AWS أول مرة</div><div class="project-level-tag" style="background:rgba(59,130,246,0.15);color:var(--blue2)" data-ar="بعد خطوة ٢" data-en="After Step 2">بعد خطوة ٢</div><p class="project-desc" data-ar="افتح حساب AWS Free Tier، شغّل سيرفر EC2، واتصل عبر SSH." data-en="Open AWS Free Tier, launch EC2, connect via SSH.">افتح حساب AWS Free Tier، شغّل سيرفر EC2، واتصل عبر SSH.</p><div class="project-stack"><span class="stack-tag">AWS</span><span class="stack-tag">EC2</span><span class="stack-tag">SSH</span></div></div>
-            <div class="project-card reveal"><div class="project-num">PROJECT / 02</div><div class="project-title" data-ar="سكريبت تنظيف تلقائي" data-en="Automatic Cleanup Script">سكريبت تنظيف تلقائي</div><div class="project-level-tag" style="background:rgba(20,184,166,0.15);color:var(--teal2)" data-ar="بعد خطوة ٤" data-en="After Step 4">بعد خطوة ٤</div><p class="project-desc" data-ar="سكريبت Bash يحذف الملفات المؤقتة الأقدم من ٧ أيام عبر cron." data-en="Bash script deleting temp files older than 7 days via cron.">سكريبت Bash يحذف الملفات المؤقتة الأقدم من ٧ أيام عبر cron.</p><div class="project-stack"><span class="stack-tag">Bash</span><span class="stack-tag">cron</span><span class="stack-tag">Linux</span></div></div>
-            <div class="project-card reveal"><div class="project-num">PROJECT / 03</div><div class="project-title" data-ar="أداة فحص موارد AWS" data-en="AWS Resource Checker">أداة فحص موارد AWS</div><div class="project-level-tag" style="background:rgba(34,197,94,0.15);color:var(--green2)" data-ar="بعد خطوة ٦" data-en="After Step 6">بعد خطوة ٦</div><p class="project-desc" data-ar="سكريبت Python + boto3 يسرد سيرفرات EC2 العاملة ويُنبّهك لو نسيت إيقافها." data-en="Python + boto3 script listing running EC2 servers and alerting if idle.">سكريبت Python + boto3 يسرد سيرفرات EC2 العاملة ويُنبّهك لو نسيت إيقافها.</p><div class="project-stack"><span class="stack-tag">Python</span><span class="stack-tag">boto3</span><span class="stack-tag">EC2</span></div></div>
-            <div class="project-card reveal"><div class="project-num">PROJECT / 04</div><div class="project-title" data-ar="أول تطبيق محوسب" data-en="Your First Containerized App">أول تطبيق محوسب</div><div class="project-level-tag" style="background:rgba(168,85,247,0.15);color:var(--purple2)" data-ar="بعد خطوة ٨" data-en="After Step 8">بعد خطوة ٨</div><p class="project-desc" data-ar="حوّل تطبيق ويب بسيط إلى صورة Docker وارفعها إلى Docker Hub." data-en="Turn a simple web app into a Docker image and push to Docker Hub.">حوّل تطبيق ويب بسيط إلى صورة Docker وارفعها إلى Docker Hub.</p><div class="project-stack"><span class="stack-tag">Docker</span><span class="stack-tag">Docker Hub</span></div></div>
-            <div class="project-card reveal"><div class="project-num">PROJECT / 05</div><div class="project-title" data-ar="بنية AWS كاملة بـ Terraform" data-en="Complete AWS Infrastructure with Terraform">بنية AWS كاملة بـ Terraform</div><div class="project-level-tag" style="background:rgba(245,158,11,0.15);color:var(--amber2)" data-ar="بعد خطوة ١٠" data-en="After Step 10">بعد خطوة ١٠</div><p class="project-desc" data-ar="أنشئ VPC + EC2 + Security Group بالكامل عبر Terraform." data-en="Create VPC + EC2 + Security Group entirely with Terraform.">أنشئ VPC + EC2 + Security Group بالكامل عبر Terraform.</p><div class="project-stack"><span class="stack-tag">Terraform</span><span class="stack-tag">AWS</span></div></div>
-            <div class="project-card reveal"><div class="project-num">PROJECT / 06</div><div class="project-title" data-ar="خط CI/CD من الكود للنشر" data-en="CI/CD Pipeline from Code to Deploy">خط CI/CD من الكود للنشر</div><div class="project-level-tag" style="background:rgba(239,68,68,0.15);color:#FCA5A5" data-ar="بعد خطوة ١٢" data-en="After Step 12">بعد خطوة ١٢</div><p class="project-desc" data-ar="اربط GitHub Actions بمشروعك: عند رفع كود، يبني الصورة وينشرها." data-en="Connect GitHub Actions: new code triggers build and deploy.">اربط GitHub Actions بمشروعك: عند رفع كود، يبني الصورة وينشرها.</p><div class="project-stack"><span class="stack-tag">GitHub Actions</span><span class="stack-tag">Docker</span><span class="stack-tag">CI/CD</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 01</div><div class="project-title" data-ar="موقعك على سيرفر Linux" data-en="Your Site on a Linux Server">موقعك على سيرفر Linux</div><div class="project-level-tag" style="background:rgba(59,130,246,0.15);color:var(--blue2)" data-ar="بعد خطوة ٣" data-en="After Step 3">بعد خطوة ٣</div><p class="project-desc" data-ar="شغّل سيرفر Linux، ثبّت Nginx، وانشر صفحة HTML بسكريبت Bash واحد." data-en="Spin up a Linux server, install Nginx, and deploy an HTML page with a single Bash script.">شغّل سيرفر Linux، ثبّت Nginx، وانشر صفحة HTML بسكريبت Bash واحد.</p><div class="project-stack"><span class="stack-tag">Linux</span><span class="stack-tag">Bash</span><span class="stack-tag">Nginx</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 02</div><div class="project-title" data-ar="تطبيق متعدد الحاويات" data-en="Multi-Container App">تطبيق متعدد الحاويات</div><div class="project-level-tag" style="background:rgba(20,184,166,0.15);color:var(--teal2)" data-ar="بعد خطوة ٧" data-en="After Step 7">بعد خطوة ٧</div><p class="project-desc" data-ar="تطبيق ويب + قاعدة بيانات + Nginx، تعمل كلها بأمر واحد عبر Docker Compose." data-en="A web app + database + Nginx, all started with one command via Docker Compose.">تطبيق ويب + قاعدة بيانات + Nginx، تعمل كلها بأمر واحد عبر Docker Compose.</p><div class="project-stack"><span class="stack-tag">Docker</span><span class="stack-tag">Compose</span><span class="stack-tag">Nginx</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 03</div><div class="project-title" data-ar="خط CI/CD أول" data-en="Your First CI/CD Pipeline">خط CI/CD أول</div><div class="project-level-tag" style="background:rgba(34,197,94,0.15);color:var(--green2)" data-ar="بعد خطوة ٨" data-en="After Step 8">بعد خطوة ٨</div><p class="project-desc" data-ar="عند كل Push: شغّل الاختبارات، ابنِ صورة Docker، وارفعها إلى سجل الصور تلقائياً." data-en="On every push: run tests, build a Docker image and push it to a registry automatically.">عند كل Push: شغّل الاختبارات، ابنِ صورة Docker، وارفعها إلى سجل الصور تلقائياً.</p><div class="project-stack"><span class="stack-tag">GitHub Actions</span><span class="stack-tag">Docker</span><span class="stack-tag">CI/CD</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 04</div><div class="project-title" data-ar="بنية AWS بـ Terraform" data-en="AWS Infrastructure with Terraform">بنية AWS بـ Terraform</div><div class="project-level-tag" style="background:rgba(245,158,11,0.15);color:var(--amber2)" data-ar="بعد خطوة ١٠" data-en="After Step 10">بعد خطوة ١٠</div><p class="project-desc" data-ar="أنشئ VPC وEC2 وقاعدة بيانات RDS بالكامل عبر Terraform، واحفظ الحالة في S3." data-en="Create a VPC, EC2 and an RDS database entirely with Terraform, with state stored in S3.">أنشئ VPC وEC2 وقاعدة بيانات RDS بالكامل عبر Terraform، واحفظ الحالة في S3.</p><div class="project-stack"><span class="stack-tag">Terraform</span><span class="stack-tag">AWS</span><span class="stack-tag">S3</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 05</div><div class="project-title" data-ar="النشر على Kubernetes" data-en="Deploy to Kubernetes">النشر على Kubernetes</div><div class="project-level-tag" style="background:rgba(168,85,247,0.15);color:var(--purple2)" data-ar="بعد خطوة ١٢" data-en="After Step 12">بعد خطوة ١٢</div><p class="project-desc" data-ar="انشر تطبيقك على Kubernetes باستخدام Helm chart مع Ingress وتوسّع تلقائي." data-en="Deploy your app to Kubernetes with a Helm chart, Ingress and autoscaling.">انشر تطبيقك على Kubernetes باستخدام Helm chart مع Ingress وتوسّع تلقائي.</p><div class="project-stack"><span class="stack-tag">Kubernetes</span><span class="stack-tag">Helm</span><span class="stack-tag">Ingress</span></div></div>
+            <div class="project-card reveal"><div class="project-num">PROJECT / 06</div><div class="project-title" data-ar="منصة GitOps كاملة" data-en="Full GitOps Platform">منصة GitOps كاملة</div><div class="project-level-tag" style="background:rgba(239,68,68,0.15);color:#FCA5A5" data-ar="بعد خطوة ١٤" data-en="After Step 14">بعد خطوة ١٤</div><p class="project-desc" data-ar="Argo CD ينشر من Git، Prometheus وGrafana للمراقبة، وTrivy يفحص كل صورة قبل النشر." data-en="Argo CD deploys from Git, Prometheus and Grafana monitor, and Trivy scans every image before deploy.">Argo CD ينشر من Git، Prometheus وGrafana للمراقبة، وTrivy يفحص كل صورة قبل النشر.</p><div class="project-stack"><span class="stack-tag">Argo CD</span><span class="stack-tag">Prometheus</span><span class="stack-tag">Grafana</span><span class="stack-tag">Trivy</span></div></div>
         </div>
     </section>
 
@@ -1413,13 +1406,13 @@
     <!-- ══ RESOURCES ══════════════════════════════════════════ -->
     <section class="section section-accent-2 reveal" id="resources">
         <div class="section-label" data-ar="مصادر التعلّم" data-en="LEARNING RESOURCES">مصادر التعلّم</div>
-        <h2 class="section-title" data-ar="أين تجد المحتوى التعليمي لكل خطوة؟" data-en="Where to Find Learning Content?">أين تجد المحتوى التعليمي لكل خطوة؟</h2>
-        <p class="section-sub" data-ar="منصات تقدم دورات مجانية ومدفوعة لكل موضوع — اختر ما يناسب أسلوبك." data-en="Platforms offering free and paid courses for every topic — choose what fits your style.">منصات تقدم دورات مجانية ومدفوعة لكل موضوع — اختر ما يناسب أسلوبك.</p>
+        <h2 class="section-title" data-ar="أين تتعلم كل خطوة؟" data-en="Where to Learn Each Step?">أين تتعلم كل خطوة؟</h2>
+        <p class="section-sub" data-ar="مصادر مجانية ومدفوعة. اختر ما يناسب أسلوبك." data-en="Free and paid resources. Pick what fits your style.">مصادر مجانية ومدفوعة. اختر ما يناسب أسلوبك.</p>
         <div class="resources-grid">
-            <a href="#" class="resource-card"><span class="r-icon">🎥</span><div class="r-name">YouTube</div><div class="r-desc" data-ar="آلاف المقاطع المجانية — ابحث باسم الخطوة بالإنجليزي." data-en="Thousands of free videos — search the step name in English.">آلاف المقاطع المجانية — ابحث باسم الخطوة بالإنجليزي.</div></a>
-            <a href="#" class="resource-card"><span class="r-icon">📚</span><div class="r-name">Udemy</div><div class="r-desc" data-ar="دورات منظمة وبأسعار مخفضة — الأكثر شيوعاً للمبتدئين." data-en="Structured courses at discounted prices — most popular for beginners.">دورات منظمة وبأسعار مخفضة — الأكثر شيوعاً للمبتدئين.</div></a>
-            <a href="#" class="resource-card"><span class="r-icon">📖</span><div class="r-name">Official Docs</div><div class="r-desc" data-ar="AWS، Linux، Kubernetes — المرجع الأساسي." data-en="AWS, Linux, Kubernetes docs — the ultimate reference.">AWS، Linux، Kubernetes — المرجع الأساسي.</div></a>
-            <a href="#" class="resource-card"><span class="r-icon">💻</span><div class="r-name">Practice Platforms</div><div class="r-desc" data-ar="KodeKloud، Cloud Academy — بيئات تفاعلية للتطبيق العملي." data-en="KodeKloud, Cloud Academy — interactive environments for hands-on practice.">KodeKloud، Cloud Academy — بيئات تفاعلية للتطبيق العملي.</div></a>
+            <a href="https://roadmap.sh/devops" target="_blank" rel="noopener" class="resource-card"><span class="r-icon">🗺️</span><div class="r-name">roadmap.sh</div><div class="r-desc" data-ar="خارطة DevOps التفاعلية المجتمعية، بتفاصيل كل موضوع." data-en="The community interactive DevOps roadmap, with detail on every topic.">خارطة DevOps التفاعلية المجتمعية، بتفاصيل كل موضوع.</div></a>
+            <a href="https://www.youtube.com/results?search_query=devops+for+beginners" target="_blank" rel="noopener" class="resource-card"><span class="r-icon">🎥</span><div class="r-name">YouTube</div><div class="r-desc" data-ar="آلاف المقاطع المجانية، ابحث باسم الخطوة بالإنجليزي." data-en="Thousands of free videos: search the step name in English.">آلاف المقاطع المجانية، ابحث باسم الخطوة بالإنجليزي.</div></a>
+            <a href="https://kubernetes.io/docs/home/" target="_blank" rel="noopener" class="resource-card"><span class="r-icon">📖</span><div class="r-name">Official Docs</div><div class="r-desc" data-ar="وثائق Docker وKubernetes وTerraform، المرجع الأساسي." data-en="Docker, Kubernetes and Terraform docs: the ultimate reference.">وثائق Docker وKubernetes وTerraform، المرجع الأساسي.</div></a>
+            <a href="https://kodekloud.com/" target="_blank" rel="noopener" class="resource-card"><span class="r-icon">💻</span><div class="r-name">KodeKloud</div><div class="r-desc" data-ar="بيئات تفاعلية ومختبرات عملية لكل أدوات DevOps." data-en="Interactive labs and hands-on environments for every DevOps tool.">بيئات تفاعلية ومختبرات عملية لكل أدوات DevOps.</div></a>
         </div>
     </section>
 
@@ -1428,12 +1421,12 @@
     <!-- ══ CERTS SUMMARY ══════════════════════════════════════ -->
     <section class="section section-accent-3 reveal" id="certs">
         <div class="section-label" data-ar="ملخّص الشهادات" data-en="CERTS SUMMARY">ملخّص الشهادات</div>
-        <h2 class="section-title" data-ar="الشهادات الثلاث الأساسية" data-en="The 3 Essential Certs">الشهادات الثلاث الأساسية</h2>
-        <p class="section-sub" data-ar="لا حاجة لأكثر من هذا في البداية. هذه الثلاث تظهر في إعلانات الوظائف." data-en="No need for more at the start. These three appear in job postings.">لا حاجة لأكثر من هذا في البداية. هذه الثلاث تظهر في إعلانات الوظائف.</p>
+        <h2 class="section-title" data-ar="الشهادات الثلاث في مسار DevOps" data-en="The 3 Certs in the DevOps Path">الشهادات الثلاث في مسار DevOps</h2>
+        <p class="section-sub" data-ar="الشهادات تفتح الباب، لكن المشاريع هي التي تقنع المقابِل." data-en="Certs open the door, but projects are what convince the interviewer.">الشهادات تفتح الباب، لكن المشاريع هي التي تقنع المقابِل.</p>
         <div class="certs-grid">
-            <div class="cert-card must"><div class="cert-header"><span class="cert-name">Terraform<br><small style="font-weight:400;color:var(--text3)">Certified Associate</small></span><span class="cert-badge" data-ar="خطوة ١٠" data-en="STEP 10">خطوة ١٠</span></div><div class="cert-provider">HashiCorp</div><div class="cert-why" data-ar="تُثبت فهمك للبنية التحتية ككود — مهارة أساسية." data-en="Proves you understand infrastructure as code — an essential skill.">تُثبت فهمك للبنية التحتية ككود — مهارة أساسية.</div></div>
-            <div class="cert-card must"><div class="cert-header"><span class="cert-name">AWS Solutions Architect<br><small style="font-weight:400;color:var(--text3)">Associate (SAA-C03)</small></span><span class="cert-badge" data-ar="خطوة ١١" data-en="STEP 11">خطوة ١١</span></div><div class="cert-provider">Amazon</div><div class="cert-why" data-ar="الأهم في المسار — تظهر في أكبر عدد من الإعلانات." data-en="The most important — appears in the largest number of postings.">الأهم في المسار — تظهر في أكبر عدد من الإعلانات.</div></div>
-            <div class="cert-card recommended"><div class="cert-header"><span class="cert-name">Red Hat Certified<br><small style="font-weight:400;color:var(--text3)">Engineer (RHCE)</small></span><span class="cert-badge" data-ar="خطوة ١٣" data-en="STEP 13">خطوة ١٣</span></div><div class="cert-provider">Red Hat</div><div class="cert-why" data-ar="تجمع Linux المتقدم مع Ansible — موصى بها بشدة." data-en="Combines advanced Linux with Ansible — highly recommended.">تجمع Linux المتقدم مع Ansible — موصى بها بشدة.</div></div>
+            <div class="cert-card must"><div class="cert-header"><span class="cert-name">AWS Solutions Architect<br><small style="font-weight:400;color:var(--text3)">Associate (SAA-C03)</small></span><span class="cert-badge" data-ar="خطوة ٩" data-en="STEP 9">خطوة ٩</span></div><div class="cert-provider">Amazon</div><div class="cert-why" data-ar="تُثبت أنك تفهم الكلاود الذي ستنشر عليه." data-en="Proves you understand the cloud you will deploy to.">تُثبت أنك تفهم الكلاود الذي ستنشر عليه.</div></div>
+            <div class="cert-card must"><div class="cert-header"><span class="cert-name">Terraform<br><small style="font-weight:400;color:var(--text3)">Certified Associate</small></span><span class="cert-badge" data-ar="خطوة ١٠" data-en="STEP 10">خطوة ١٠</span></div><div class="cert-provider">HashiCorp</div><div class="cert-why" data-ar="البنية التحتية ككود، مهارة في كل إعلان DevOps تقريباً." data-en="Infrastructure as code: in almost every DevOps job posting.">البنية التحتية ككود، مهارة في كل إعلان DevOps تقريباً.</div></div>
+            <div class="cert-card recommended"><div class="cert-header"><span class="cert-name">Certified Kubernetes<br><small style="font-weight:400;color:var(--text3)">Administrator (CKA)</small></span><span class="cert-badge" data-ar="خطوة ١٢" data-en="STEP 12">خطوة ١٢</span></div><div class="cert-provider">CNCF / Linux Foundation</div><div class="cert-why" data-ar="امتحان عملي بالكامل، يثبت أنك تدير Kubernetes فعلاً." data-en="A fully hands-on exam that proves you can actually run Kubernetes.">امتحان عملي بالكامل، يثبت أنك تدير Kubernetes فعلاً.</div></div>
         </div>
     </section>
 
@@ -1442,13 +1435,15 @@
     <!-- ══ FAQ ════════════════════════════════════════════════ -->
     <section class="section section-accent-1 reveal" id="faq">
         <div class="section-label" data-ar="أسئلة شائعة" data-en="FAQ">أسئلة شائعة</div>
-        <h2 class="section-title" data-ar="أسئلة يطرحها كل مبتدئ" data-en="Questions Every Beginner Asks">أسئلة يطرحها كل مبتدئ</h2>
+        <h2 class="section-title" data-ar="أسئلة يطرحها كل مبتدئ في DevOps" data-en="Questions Every DevOps Beginner Asks">أسئلة يطرحها كل مبتدئ في DevOps</h2>
         <div class="faq-list">
-            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="هل أحتاج شهادة جامعية؟" data-en="Do I need a university degree?">هل أحتاج شهادة جامعية؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="لا. هذا المسار صُمّم لمن لا خبرة سابقة. الشركات تهتم بما تستطيع بناءه (شهادات + مشاريع)." data-en="No. This path is for those with no prior experience. Companies care about what you can build (certs + projects).">لا. هذا المسار صُمّم لمن لا خبرة سابقة. الشركات تهتم بما تستطيع بناءه (شهادات + مشاريع).</div></div>
-            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="ماذا لو تأخرت عن الجدول؟" data-en="What if I fall behind schedule?">ماذا لو تأخرت عن الجدول؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="طبيعي تماماً. الاستمرارية أهم من السرعة." data-en="Completely normal. Consistency matters more than speed.">طبيعي تماماً. الاستمرارية أهم من السرعة.</div></div>
-            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="هل أحتاج جهازاً قوياً؟" data-en="Do I need a powerful computer?">هل أحتاج جهازاً قوياً؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="لا. معظم العمل على سيرفرات AWS. أي لابتوب بذاكرة ٨ جيجابايت كافٍ." data-en="No. Most work on AWS servers. Any 8GB RAM laptop is sufficient.">لا. معظم العمل على سيرفرات AWS. أي لابتوب بذاكرة ٨ جيجابايت كافٍ.</div></div>
-            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="متى أبدأ بتقديم طلبات التوظيف؟" data-en="When should I start applying?">متى أبدأ بتقديم طلبات التوظيف؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="بعد الخطوة ١١ (AWS SAA) ومشروعَين على الأقل." data-en="After Step 11 (AWS SAA) and at least 2 projects.">بعد الخطوة ١١ (AWS SAA) ومشروعَين على الأقل.</div></div>
-            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="هل أتعلم AWS أم Azure أولاً؟" data-en="AWS or Azure first?">هل أتعلم AWS أم Azure أولاً؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="AWS أولاً دائماً. Azure (الخطوة ١٤) إضافة اختيارية." data-en="AWS always first. Azure (Step 14) is optional.">AWS أولاً دائماً. Azure (الخطوة ١٤) إضافة اختيارية.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="ما الفرق بين مهندس DevOps ومهندس الكلاود؟" data-en="What is the difference between DevOps and Cloud Engineer?">ما الفرق بين مهندس DevOps ومهندس الكلاود؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="مهندس الكلاود يركّز على بناء البنية التحتية على الكلاود. مهندس DevOps يركّز على أتمتة رحلة الكود من المطوّر حتى الإنتاج (CI/CD، الحاويات، المراقبة). الأدوات متقاربة جداً." data-en="A cloud engineer focuses on building infrastructure in the cloud. A DevOps engineer focuses on automating code's journey from developer to production (CI/CD, containers, monitoring). The tools overlap a lot.">مهندس الكلاود يركّز على بناء البنية التحتية على الكلاود. مهندس DevOps يركّز على أتمتة رحلة الكود من المطوّر حتى الإنتاج (CI/CD، الحاويات، المراقبة). الأدوات متقاربة جداً.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="هل أحتاج أن أكون مبرمجاً؟" data-en="Do I need to be a programmer?">هل أحتاج أن أكون مبرمجاً؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="لا تحتاج بناء تطبيقات كاملة، لكن يجب أن تكتب سكريبتات Bash وPython بثقة وتقرأ كود المطوّرين." data-en="You don't need to build full apps, but you must write Bash and Python scripts confidently and read developers' code.">لا تحتاج بناء تطبيقات كاملة، لكن يجب أن تكتب سكريبتات Bash وPython بثقة وتقرأ كود المطوّرين.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="أي أداة CI/CD أتعلم؟" data-en="Which CI/CD tool should I learn?">أي أداة CI/CD أتعلم؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="ابدأ بـ GitHub Actions لأنها الأسهل والأكثر انتشاراً. المفاهيم تنتقل بسهولة إلى GitLab CI وJenkins." data-en="Start with GitHub Actions: it's the easiest and most widespread. The concepts transfer easily to GitLab CI and Jenkins.">ابدأ بـ GitHub Actions لأنها الأسهل والأكثر انتشاراً. المفاهيم تنتقل بسهولة إلى GitLab CI وJenkins.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="لماذا Kubernetes متأخر في المسار؟" data-en="Why is Kubernetes so late in the path?">لماذا Kubernetes متأخر في المسار؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="لأنه يعتمد على Linux والشبكات وDocker والكلاود. تعلّمه مبكراً هو أكثر سبب لضياع المبتدئين." data-en="Because it builds on Linux, networking, Docker and the cloud. Learning it too early is the top reason beginners get lost.">لأنه يعتمد على Linux والشبكات وDocker والكلاود. تعلّمه مبكراً هو أكثر سبب لضياع المبتدئين.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="متى أبدأ بتقديم طلبات التوظيف؟" data-en="When should I start applying?">متى أبدأ بتقديم طلبات التوظيف؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="بعد الخطوة ١٠ (Terraform) ومعك ٣ مشاريع على GitHub على الأقل، منها خط CI/CD يعمل." data-en="After Step 10 (Terraform) with at least 3 projects on GitHub, including a working CI/CD pipeline.">بعد الخطوة ١٠ (Terraform) ومعك ٣ مشاريع على GitHub على الأقل، منها خط CI/CD يعمل.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="كيف أستعد للمقابلة؟" data-en="How do I prepare for interviews?">كيف أستعد للمقابلة؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="اشرح مشاريعك بصوت عالٍ: ماذا بنيت، لماذا اخترت هذه الأداة، وما المشكلة التي واجهتك وكيف حللتها. وتدرّب على أسئلة Linux والشبكات وDocker لأنها الأكثر تكراراً." data-en="Explain your projects out loud: what you built, why you chose each tool, and a problem you hit and how you solved it. Practice Linux, networking and Docker questions: they come up the most.">اشرح مشاريعك بصوت عالٍ: ماذا بنيت، لماذا اخترت هذه الأداة، وما المشكلة التي واجهتك وكيف حللتها. وتدرّب على أسئلة Linux والشبكات وDocker لأنها الأكثر تكراراً.</div></div>
+            <div class="faq-item" onclick="toggleFaq(this)"><div class="faq-q"><span data-ar="هل يُحفظ تقدّمي في القائمة؟" data-en="Is my checklist progress saved?">هل يُحفظ تقدّمي في القائمة؟</span><span class="faq-arrow">▼</span></div><div class="faq-a" data-ar="نعم، يُحفظ في متصفحك على هذا الجهاز. لو فتحت الموقع من جهاز آخر ستبدأ من جديد." data-en="Yes, it's saved in your browser on this device. On another device you'll start fresh.">نعم، يُحفظ في متصفحك على هذا الجهاز. لو فتحت الموقع من جهاز آخر ستبدأ من جديد.</div></div>
         </div>
     </section>
 
@@ -1466,20 +1461,20 @@
         </div>
 
         <div class="checklist" id="checklistEl">
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١. أساسيات تقنية المعلومات، الكلاود، TCP/IP، وDevOps" data-en="1. IT, Cloud, TCP/IP & DevOps Fundamentals">١. أساسيات تقنية المعلومات، الكلاود، TCP/IP، وDevOps</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٢. مقدمة لخدمات AWS الأساسية" data-en="2. AWS Core Services Introduction">٢. مقدمة لخدمات AWS الأساسية</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٣. معسكر Linux للمبتدئين" data-en="3. Linux Bootcamp for Beginners">٣. معسكر Linux للمبتدئين</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٤. إتقان Bash Scripting" data-en="4. Bash Scripting Mastery">٤. إتقان Bash Scripting</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٥. إتقان Git" data-en="5. Git Mastery">٥. إتقان Git</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٦. أتمتة AWS باستخدام Python" data-en="6. AWS Automation with Python">٦. أتمتة AWS باستخدام Python</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٧. YAML للمبتدئين" data-en="7. YAML for Beginners">٧. YAML للمبتدئين</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٨. إتقان Docker" data-en="8. Docker Mastery">٨. إتقان Docker</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٩. إتقان Kubernetes" data-en="9. Kubernetes Mastery">٩. إتقان Kubernetes</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٠. شهادة Terraform" data-en="10. Terraform Certified Associate">١٠. شهادة Terraform</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١١. شهادة AWS Solutions Architect" data-en="11. AWS Solutions Architect Associate">١١. شهادة AWS Solutions Architect</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٢. CI/CD (Jenkins/GA أو GitLab)" data-en="12. CI/CD (Jenkins/GA or GitLab)">١٢. CI/CD (Jenkins/GA أو GitLab)</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٣. شهادة RHCE + Ansible" data-en="13. RHCE + Ansible on AWS">١٣. شهادة RHCE + Ansible</div></div>
-            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٤. اختيارية: Azure Fundamentals" data-en="14. Optional: Azure Fundamentals">١٤. اختيارية: Azure Fundamentals</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١. أساسيات تقنية المعلومات والشبكات" data-en="1. IT & Networking Fundamentals">١. أساسيات تقنية المعلومات والشبكات</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٢. Linux وسطر الأوامر" data-en="2. Linux & Command Line">٢. Linux وسطر الأوامر</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٣. Bash Scripting" data-en="3. Bash Scripting">٣. Bash Scripting</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٤. Git وGitHub" data-en="4. Git & GitHub">٤. Git وGitHub</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٥. Python أو Go" data-en="5. Python or Go">٥. Python أو Go</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٦. الشبكات والأمان وNginx" data-en="6. Networking, Security & Nginx">٦. الشبكات والأمان وNginx</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٧. Docker وCompose" data-en="7. Docker & Compose">٧. Docker وCompose</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٨. CI/CD" data-en="8. CI/CD">٨. CI/CD</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="٩. شهادة AWS SAA" data-en="9. AWS SAA Certificate">٩. شهادة AWS SAA</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٠. شهادة Terraform" data-en="10. Terraform Certificate">١٠. شهادة Terraform</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١١. Ansible" data-en="11. Ansible">١١. Ansible</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٢. Kubernetes (CKA) + Helm" data-en="12. Kubernetes (CKA) + Helm">١٢. Kubernetes (CKA) + Helm</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٣. المراقبة والسجلات" data-en="13. Monitoring & Logging">١٣. المراقبة والسجلات</div></div>
+            <div class="check-item" onclick="toggleCheck(this)"><div class="check-box"></div><div class="check-text" data-ar="١٤. GitOps وDevSecOps" data-en="14. GitOps & DevSecOps">١٤. GitOps وDevSecOps</div></div>
         </div>
     </section>
 
@@ -1487,13 +1482,14 @@
 
     <!-- ══ FOOTER ══════════════════════════════════════════════ -->
     <footer id="footer">
-        <div class="footer-title" data-ar="ابدأ اليوم، لا تنتظر الكمال." data-en="Start Today, Don't Wait for Perfection.">ابدأ اليوم، لا تنتظر الكمال.</div>
-        <div class="footer-sub" data-ar="١٤ خطوة واضحة · ٣ شهادات أساسية · رحلة تعلّم منظّمة" data-en="14 clear steps · 3 essential certs · a structured learning journey">١٤ خطوة واضحة · ٣ شهادات أساسية · رحلة تعلّم منظّمة</div>
+        <div class="footer-title" data-ar="أتمت كل شيء، وابدأ اليوم." data-en="Automate Everything, Start Today.">أتمت كل شيء، وابدأ اليوم.</div>
+        <div class="footer-sub" data-ar="١٤ خطوة واضحة · ٣ شهادات · ٦ مشاريع عملية" data-en="14 clear steps · 3 certs · 6 hands-on projects">١٤ خطوة واضحة · ٣ شهادات · ٦ مشاريع عملية</div>
         <div style="margin-top:1.2rem; display:flex; gap:1.2rem; justify-content:center; flex-wrap:wrap; font-size:0.85rem;">
             <a href="https://www.linkedin.com/in/1majedalsubaie" target="_blank" rel="noopener" style="color:var(--text2); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; transition:0.3s; border:1px solid var(--card-border); padding:0.3rem 1rem; border-radius:40px;">🔗 LinkedIn</a>
             <a href="https://github.com/1xMajed" target="_blank" rel="noopener" style="color:var(--text2); text-decoration:none; display:inline-flex; align-items:center; gap:0.4rem; transition:0.3s; border:1px solid var(--card-border); padding:0.3rem 1rem; border-radius:40px;">🐙 GitHub</a>
         </div>
     </footer>
+
 
     <script>
         let currentLang = 'ar';
@@ -1517,12 +1513,30 @@
             });
             document.querySelectorAll('.check-item').forEach(el => { el.style.flexDirection = currentLang === 'en' ? 'row' :
                     'row-reverse'; });
+            try { localStorage.setItem('devops-lang', currentLang); } catch (e) {}
         }
 
         function toggleCheck(el) {
             el.classList.toggle('done');
             el.querySelector('.check-box').textContent = el.classList.contains('done') ? '✓' : '';
             updateProgress();
+            saveChecks();
+        }
+
+        function saveChecks() {
+            const done = [];
+            document.querySelectorAll('.check-item').forEach((el, i) => { if (el.classList.contains('done')) done.push(i); });
+            try { localStorage.setItem('devops-checklist', JSON.stringify(done)); } catch (e) {}
+        }
+
+        function loadSaved() {
+            try {
+                const done = JSON.parse(localStorage.getItem('devops-checklist') || '[]');
+                const items = document.querySelectorAll('.check-item');
+                done.forEach(i => { if (items[i]) { items[i].classList.add('done'); items[i].querySelector('.check-box').textContent = '✓'; } });
+                updateProgress();
+                if (localStorage.getItem('devops-lang') === 'en') toggleLang();
+            } catch (e) {}
         }
 
         function updateProgress() {
@@ -1532,6 +1546,8 @@
             document.getElementById('progressFill').style.width = pct + '%';
             document.getElementById('progressText').textContent = done.length + ' / ' + all.length;
         }
+
+        loadSaved();
 
         function toggleFaq(el) { el.classList.toggle('open'); }
 
