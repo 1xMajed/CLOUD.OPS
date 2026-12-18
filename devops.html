@@ -1512,6 +1512,27 @@
             el.classList.toggle('done');
             el.querySelector('.check-box').textContent = el.classList.contains('done') ? '✓' : '';
             updateProgress();
+            saveChecklist();
+        }
+
+        const CHECKLIST_KEY = 'cloudops-devops-checklist-v1';
+
+        function saveChecklist() {
+            const done = [];
+            document.querySelectorAll('.check-item').forEach((el, i) => { if (el.classList.contains('done')) done.push(i); });
+            try { localStorage.setItem(CHECKLIST_KEY, JSON.stringify(done)); } catch (e) { /* storage unavailable */ }
+        }
+
+        function loadChecklist() {
+            let done = [];
+            try { done = JSON.parse(localStorage.getItem(CHECKLIST_KEY) || '[]'); } catch (e) { done = []; }
+            if (!Array.isArray(done)) done = [];
+            document.querySelectorAll('.check-item').forEach((el, i) => {
+                const isDone = done.includes(i);
+                el.classList.toggle('done', isDone);
+                el.querySelector('.check-box').textContent = isDone ? '✓' : '';
+            });
+            updateProgress();
         }
 
         function updateProgress() {
@@ -1523,6 +1544,8 @@
         }
 
         function toggleFaq(el) { el.classList.toggle('open'); }
+
+        loadChecklist();
 
         const observer = new IntersectionObserver((entries) => {
             entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i *
